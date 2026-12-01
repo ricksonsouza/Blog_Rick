@@ -1,0 +1,42 @@
+body{
+    background-color: black;
+    background-size: cover;
+    text-align: center;
+}
+a{
+    color: rgb(251, 132, 4);
+}
+h1{
+    color: rgb(217, 106, 10);
+}
+h3{
+    color: rgb(217, 106, 10);
+}
+h2{
+    color: rgb(217, 106, 10);
+}
+p{
+    color: white;
+}
+mark{
+    background-color: rgb(217, 106, 10);
+    color: white;
+}
+.contato{
+    display: flex;
+    text-align: center;
+    justify-items: center;
+    margin-left: 870px;
+    gap: 25px;
+}
+.cor1{
+    animation: mudarcor 10s;
+    color: orange;
+}
+@keyframes mudarcor{
+    from{color: rgb(158, 108, 16);}
+    to{color: rgb(245, 188, 82);}
+}
+
+
+

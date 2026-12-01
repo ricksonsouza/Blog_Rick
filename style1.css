@@ -1,0 +1,89 @@
+a{
+    color: rgb(251, 132, 4);
+}
+h1{
+    color: rgb(217, 106, 10);
+}
+mark{
+    background-color: rgb(217, 106, 10);
+    color: white;
+}
+p{
+    color: white;
+}
+ol{
+    /*display: inline-block;*/
+    color: white;
+}
+body{
+    background-image: url(cozinha.png);
+    background-size: cover;
+}
+table{
+    color: white; text-align: center;
+}
+fieldset{
+    color: white;
+}
+header{
+    background-color: rgb(217, 106, 10);
+    margin: 0;
+}
+h3{
+    color: rgb(217, 106, 10);
+}
+h2{
+    color: rgb(217, 106, 10);
+}
+.culinaria{
+    padding: 20px;
+    border: 2px solid  rgb(217, 106, 10);
+    margin: 2px auto;
+    max-width: 900px;
+    background-color: rgba(0, 0, 0, 0.637);
+   
+}
+.macarrao{
+    padding: 40px;
+    margin: 20px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.Hamburguer{
+    padding: 40px;
+    margin: 20px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.Bolo{
+    padding: 40px;
+    margin: 20px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.Bolo strong{
+    font-size: 20px;
+    color: chocolate;
+}
+.Hamburguer strong{
+    font-size: 20px;
+    color: chocolate;
+}
+.macarrao strong{
+    font-size: 20px;
+    color: chocolate;
+}
+.comida{
+    width: 300px;
+    transition: 1s;
+}
+.comida:hover{
+    width: 350px;
+}
+
+
+
+
